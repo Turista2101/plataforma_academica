@@ -1,0 +1,105 @@
+# =============================================================================
+# GIT IGNORE - Plataforma Académica
+# =============================================================================
+
+# -------- ENTORNO VIRTUAL --------
+venv/
+env/
+ENV/
+.venv/
+.env
+.env.local
+.env.*.local
+
+# -------- PYTHON --------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+pip-log.txt
+pip-delete-this-directory.txt
+
+# -------- IDE Y EDITORES --------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+*.sublime-project
+*.sublime-workspace
+.project
+.pydevproject
+
+# -------- TESTING --------
+.tox/
+.coverage
+.coverage.*
+.cache
+.pytest_cache/
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+htmlcov/
+
+# -------- TIPO DE CHEQUEO --------
+.mypy_cache/
+.dmypy.json
+dmypy.json
+
+# -------- LINTING --------
+.flake8
+.pylintrc
+
+# -------- LOGGING --------
+logs/
+*.log
+
+# -------- BASE DE DATOS --------
+*.db
+*.sqlite
+*.sqlite3
+*.postgres
+
+# -------- ARCHIVOS TEMPORALES --------
+*.tmp
+*.temp
+*.bak
+*.backup
+*~
+.~*
+
+# -------- ARCHIVOS DE CONFIGURACIÓN SENSIBLE --------
+.env
+.env.*
+!.env.example
+
+# -------- NODE (si se usa frontend) --------
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# -------- DOCKER --------
+.dockerignore
+
+# -------- OS --------
+.DS_Store
+Thumbs.db

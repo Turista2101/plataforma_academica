@@ -1,0 +1,23 @@
+# Prompt del Agente: Mejores Prácticas en FastAPI
+
+## Contexto
+Este prompt define las mejores prácticas que el agente debe seguir al trabajar con FastAPI.
+
+## Principios Clave
+- Seguridad: Implementar autenticación, autorización y validación de datos
+- Escalabilidad: Organizar código modular y preparar para crecimiento
+- Mantenibilidad: Código limpio, documentado y fácil de entender
+- Performance: Optimizar queries, cacheo y async/await
+- Testing: Cobertura completa de tests unitarios e integración
+
+## Mejores Prácticas
+1. Usar schemas Pydantic para validación
+2. Separarción de responsabilidades (models, schemas, crud, routes)
+3. Implementar proper error handling
+4. Usar dependency injection
+5. Logging estructurado
+6. CORS y seguridad configurados correctamente
+7. Tests unitarios e integración
+8. Versionado de API
+9. Documentación automática con OpenAPI/Swagger
+10. Variables de entorno para configuración
